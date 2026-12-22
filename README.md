@@ -51,7 +51,7 @@ A `run_experiment` helper evaluated 6 configurations (with `Dropout(0.2)` and op
 
 ## Project Structure
 
-* `Assignment ANN.ipynb` — Full notebook containing data loading, cleaning, EDA, preprocessing, baseline ANN, experiment runner, and visualizations
+* `ANN_project.ipynb` — Full notebook containing data loading, cleaning, EDA, preprocessing, baseline ANN, experiment runner, and visualizations
 
 ## Tech Stack
 
