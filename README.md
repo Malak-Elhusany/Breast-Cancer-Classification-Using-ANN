@@ -1,6 +1,6 @@
 # Breast Cancer Classification Using ANN
 
-An end-to-end Artificial Neural Network (ANN) binary classification project built in Python (`Assignment ANN.ipynb`) to classify breast tumors as malignant or benign using numerical measurements from the Scikit-learn Breast Cancer dataset.
+An end-to-end Artificial Neural Network (ANN) binary classification project built in Python (`ANN_project.ipynb`) to classify breast tumors as malignant or benign using numerical measurements from the Scikit-learn Breast Cancer dataset.
 
 ## Overview
 
